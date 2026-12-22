@@ -1,24 +1,18 @@
 [app]
 title = Шахматный тренер
-
-package.name = chesstrainer
-package.domain = org.example.chesstrainer
-
+package.name = ChessTrainer
+package.domain = org.chesstrainer
 source.dir = .
-source.include_exts = py,png,jpg,kv,atlas
-
+source.include_exts = py,png,jpg,kv,txt
 version = 1.0
-
-# Все зависимости в одном файле requirements
 requirements = python3,kivy==2.3.0,chess
-
 orientation = portrait
 fullscreen = 0
-
-android.minapi = 21
+android.api = 34
+android.minapi = 24
+android.ndk = 26b
 android.archs = arm64-v8a
-
-presplash.color = #22262B
+android.accept_sdk_license = True
 
 [buildozer]
 log_level = 2
